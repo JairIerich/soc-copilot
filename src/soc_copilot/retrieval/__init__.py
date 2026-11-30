@@ -1,0 +1,1 @@
+"""Persistência e busca híbrida."""
