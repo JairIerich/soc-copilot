@@ -1,0 +1,162 @@
+version: 1
+cases:
+- id: q01
+  question: O que ocorreu no evento LAB-SSH-001 de origem 192.0.2.1?
+  expected_answer: Falha de autenticação SSH para usuário admin; acesso negado. Origem
+    192.0.2.1.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-SSH-001
+- id: q02
+  question: O que ocorreu no evento LAB-SSH-010 de origem 192.0.2.10?
+  expected_answer: Falha de autenticação SSH para usuário admin; acesso negado. Origem
+    192.0.2.10.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-SSH-010
+- id: q03
+  question: O que ocorreu no evento LAB-SUDO-001 de origem 192.0.2.21?
+  expected_answer: Escalação de privilégio via sudo pelo usuário operador; ação permitida.
+    Origem 192.0.2.21.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-SUDO-001
+- id: q04
+  question: O que ocorreu no evento LAB-SUDO-010 de origem 192.0.2.30?
+  expected_answer: Escalação de privilégio via sudo pelo usuário operador; ação permitida.
+    Origem 192.0.2.30.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-SUDO-010
+- id: q05
+  question: O que ocorreu no evento LAB-FIM-001 de origem 192.0.2.41?
+  expected_answer: 'Integridade de arquivo: /etc/ssh/sshd_config foi modificado. Origem
+    192.0.2.41.'
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-FIM-001
+- id: q06
+  question: O que ocorreu no evento LAB-FIM-010 de origem 192.0.2.50?
+  expected_answer: 'Integridade de arquivo: /etc/ssh/sshd_config foi modificado. Origem
+    192.0.2.50.'
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-FIM-010
+- id: q07
+  question: O que ocorreu no evento LAB-MALWARE-001 de origem 192.0.2.61?
+  expected_answer: Antivírus detectou arquivo EICAR de teste em C:/Lab/eicar.txt;
+    quarentena. Origem 192.0.2.61.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-MALWARE-001
+- id: q08
+  question: O que ocorreu no evento LAB-MALWARE-010 de origem 192.0.2.70?
+  expected_answer: Antivírus detectou arquivo EICAR de teste em C:/Lab/eicar.txt;
+    quarentena. Origem 192.0.2.70.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-MALWARE-010
+- id: q09
+  question: O que ocorreu no evento LAB-SCAN-001 de origem 192.0.2.81?
+  expected_answer: Firewall bloqueou varredura de portas TCP 22, 80 e 443. Origem
+    192.0.2.81.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-SCAN-001
+- id: q10
+  question: O que ocorreu no evento LAB-SCAN-010 de origem 192.0.2.90?
+  expected_answer: Firewall bloqueou varredura de portas TCP 22, 80 e 443. Origem
+    192.0.2.90.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-SCAN-010
+- id: q11
+  question: O que ocorreu no evento LAB-ACCOUNT-001 de origem 192.0.2.101?
+  expected_answer: Conta de laboratório backup_svc criada no host Windows. Origem
+    192.0.2.101.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-ACCOUNT-001
+- id: q12
+  question: O que ocorreu no evento LAB-ACCOUNT-010 de origem 192.0.2.110?
+  expected_answer: Conta de laboratório backup_svc criada no host Windows. Origem
+    192.0.2.110.
+  expected_sources:
+  - samples/wazuh_alerts.json
+  expected_event_ids:
+  - LAB-ACCOUNT-010
+- id: q13
+  question: O que ocorreu no evento LAB-SQLI-001 de origem 192.0.2.121?
+  expected_answer: 'DVWA: tentativa de SQL injection em /vulnerabilities/sqli/; HTTP
+    200. Origem 192.0.2.121.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-SQLI-001
+- id: q14
+  question: O que ocorreu no evento LAB-SQLI-010 de origem 192.0.2.130?
+  expected_answer: 'DVWA: tentativa de SQL injection em /vulnerabilities/sqli/; HTTP
+    200. Origem 192.0.2.130.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-SQLI-010
+- id: q15
+  question: O que ocorreu no evento LAB-XSS-001 de origem 192.0.2.141?
+  expected_answer: 'DVWA: marcador de XSS refletido em /vulnerabilities/xss_r/; HTTP
+    200. Origem 192.0.2.141.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-XSS-001
+- id: q16
+  question: O que ocorreu no evento LAB-XSS-010 de origem 192.0.2.150?
+  expected_answer: 'DVWA: marcador de XSS refletido em /vulnerabilities/xss_r/; HTTP
+    200. Origem 192.0.2.150.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-XSS-010
+- id: q17
+  question: O que ocorreu no evento LAB-BRUTE-001 de origem 192.0.2.161?
+  expected_answer: 'DVWA: falha de login repetida em /vulnerabilities/brute/; HTTP
+    401. Origem 192.0.2.161.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-BRUTE-001
+- id: q18
+  question: O que ocorreu no evento LAB-BRUTE-010 de origem 192.0.2.170?
+  expected_answer: 'DVWA: falha de login repetida em /vulnerabilities/brute/; HTTP
+    401. Origem 192.0.2.170.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-BRUTE-010
+- id: q19
+  question: O que ocorreu no evento LAB-UPLOAD-001 de origem 192.0.2.181?
+  expected_answer: 'DVWA: upload de arquivo teste.php em /vulnerabilities/upload/;
+    HTTP 403. Origem 192.0.2.181.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-UPLOAD-001
+- id: q20
+  question: O que ocorreu no evento LAB-UPLOAD-010 de origem 192.0.2.190?
+  expected_answer: 'DVWA: upload de arquivo teste.php em /vulnerabilities/upload/;
+    HTTP 403. Origem 192.0.2.190.'
+  expected_sources:
+  - samples/dvwa_alerts.csv
+  expected_event_ids:
+  - LAB-UPLOAD-010
