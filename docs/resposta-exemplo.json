@@ -1,0 +1,66 @@
+{
+  "question": "O que ocorreu no evento LAB-SQLI-001 de origem 192.0.2.121?",
+  "answer": "Evidência mais próxima encontrada: tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.121. Cenário sintético LAB-SQLI-001. [S1]",
+  "citations": [
+    {
+      "id": "S1",
+      "chunk_id": "6060593939a603a85f79a41893e0138ce8e6815a7e69c7136e52cfab7088327a",
+      "event_id": "LAB-SQLI-001",
+      "source": "samples/dvwa_alerts.csv",
+      "record": 1,
+      "timestamp": "2026-11-02T06:00:00Z",
+      "excerpt": "tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.121. Cenário sintético LAB-SQLI-001. | src_ip=192.0.2.121 | synthetic=true | timestamp=2026-11-02T06:00:00Z"
+    }
+  ],
+  "retrieved": [
+    {
+      "id": "S1",
+      "chunk_id": "6060593939a603a85f79a41893e0138ce8e6815a7e69c7136e52cfab7088327a",
+      "event_id": "LAB-SQLI-001",
+      "source": "samples/dvwa_alerts.csv",
+      "record": 1,
+      "timestamp": "2026-11-02T06:00:00Z",
+      "excerpt": "tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.121. Cenário sintético LAB-SQLI-001. | src_ip=192.0.2.121 | synthetic=true | timestamp=2026-11-02T06:00:00Z"
+    },
+    {
+      "id": "S2",
+      "chunk_id": "281218faefb6d83cddceb69fda09a75b805bbdcb0aede13620428f2b699d0b30",
+      "event_id": "LAB-SQLI-011",
+      "source": "samples/dvwa_alerts.csv",
+      "record": 11,
+      "timestamp": "2026-11-02T08:30:00Z",
+      "excerpt": "tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.131. Cenário sintético LAB-SQLI-011. | src_ip=192.0.2.131 | synthetic=true | timestamp=2026-11-02T08:30:00Z"
+    },
+    {
+      "id": "S3",
+      "chunk_id": "602a0b67780878f240dce2e2ee95943da547c7cf2a574b6915ad375b2fd29c9a",
+      "event_id": "LAB-SQLI-007",
+      "source": "samples/dvwa_alerts.csv",
+      "record": 7,
+      "timestamp": "2026-11-02T07:30:00Z",
+      "excerpt": "tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.127. Cenário sintético LAB-SQLI-007. | src_ip=192.0.2.127 | synthetic=true | timestamp=2026-11-02T07:30:00Z"
+    },
+    {
+      "id": "S4",
+      "chunk_id": "dd374ff8e05843f8975cedf0a1ffc50e4acef1776e862d76782046c050b3e9c2",
+      "event_id": "LAB-SQLI-008",
+      "source": "samples/dvwa_alerts.csv",
+      "record": 8,
+      "timestamp": "2026-11-02T07:45:00Z",
+      "excerpt": "tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.128. Cenário sintético LAB-SQLI-008. | src_ip=192.0.2.128 | synthetic=true | timestamp=2026-11-02T07:45:00Z"
+    },
+    {
+      "id": "S5",
+      "chunk_id": "b9d879bd4f254c2eed6a9602bb2d434a895f69ad424fb291c358f3506efd20d9",
+      "event_id": "LAB-SQLI-009",
+      "source": "samples/dvwa_alerts.csv",
+      "record": 9,
+      "timestamp": "2026-11-02T08:00:00Z",
+      "excerpt": "tentativa de SQL injection em /vulnerabilities/sqli/; HTTP 200. Origem 192.0.2.129. Cenário sintético LAB-SQLI-009. | src_ip=192.0.2.129 | synthetic=true | timestamp=2026-11-02T08:00:00Z"
+    }
+  ],
+  "provider": "extractive",
+  "model": "evidence-baseline-v1",
+  "warnings": [],
+  "tool_trace": []
+}
